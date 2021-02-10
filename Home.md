@@ -20,3 +20,10 @@ Hola, soy Paula Catalina Piñeros, soy de Bogotá, nací el 15 de octubre de 199
 Para este proyecto realizaré el rol de Directora del proyecto
 
 ![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/Foto.jpeg)
+
+Hola, soy Santiago Bermudez Rivera, soy de Bogotá, nací el 17 de Septiembre  de 1998. Estoy en 8vo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Me considero una persona alegre , analítico y extrovertido. Me gustan el fútbol, los idiomas y salir con mis amigos.
+
+Para este proyecto realizare el rol de Director de arquitecto/Desarrollador.
+
+![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/fotoppp.jpg)
+
