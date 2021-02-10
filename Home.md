@@ -2,6 +2,7 @@
 # INTEGRANTES
 
 Hola, soy Jose Mario Arias, soy de Bogotá, nací el 27 de febrero de 1999. Estoy en 8vo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Me considero una persona que logra generar un ambiente divertido entre amigos y conocidos contando historias/anécdotas. Me gustan los deportes, los videojuegos y la astronomía.
+
 Para este proyecto realizare el rol de Director de calidad.
 
 ![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/WhatsApp%20Image%202021-02-09%20at%2010.19.36%20PM.jpeg)
