@@ -7,3 +7,9 @@ Para este proyecto realizare el rol de Director de calidad/Desarrollador.
 
 ![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/WhatsApp%20Image%202021-02-09%20at%2010.19.36%20PM.jpeg)
 
+
+Hola, soy Nicolai Barrera, soy de Zipaquirá, nací el 12 de noviembre de 1999. Estoy en 8vo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Me considero una persona proactiva social y comunicativa tanto para un trabajo como para convivir, Me gustan los deportes, las películas y salir de fiesta.
+
+Para este proyecto realizare el rol de Director de desarrollo.
+
+![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/Captura.PNG)
