@@ -13,3 +13,10 @@ Hola, soy Nicolai Barrera, soy de Zipaquirá, nací el 12 de noviembre de 1999. 
 Para este proyecto realizare el rol de Director de desarrollo.
 
 ![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/Captura.PNG)
+
+
+Hola, soy Paula Catalina Piñeros, soy de Bogotá, nací el 15 de octubre de 1999. Estoy en 9no semestre de ingeniería de sistemas y de ingeniería industrial en la Pontificia Universidad Javeriana. Me considero una persona extrovertida, optimista y que se ríe mucho. Me gusta la música, pintar y salir con amigos.
+
+Para este proyecto realizaré el rol de Directora del proyecto
+
+![](https://github.com/IngeSoft202110/FoodMaker/blob/main/Fotos/Foto.jpeg)
